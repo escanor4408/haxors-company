@@ -12,8 +12,8 @@
     <link rel="preconnect" href="https://cdn.simpleicons.org" crossorigin>
     <link rel="dns-prefetch" href="https://i.imgur.com">
     <link rel="dns-prefetch" href="https://cdn.simpleicons.org">
-    <link rel="preload" as="image" href="https://i.imgur.com/EG9cjQV.jpeg" fetchpriority="high">
-    <link rel="preload" as="image" href="https://i.imgur.com/00U5uMm.jpeg" fetchpriority="high">
+    <link rel="preload" as="image" href="https://res.cloudinary.com/mnfa001m/image/upload/v1796761897/1796761837113.jpg" fetchpriority="high">
+    <link rel="preload" as="image" href="https://res.cloudinary.com/mnfa001m/image/upload/v1796759437/IMG_20261128_164932.jpg" fetchpriority="high">
     
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -189,13 +189,8 @@
         .section-title em { font-style: italic; color: var(--gold-highlight); text-shadow: 0 0 18px rgba(255, 217, 112, 0.3), 0 0 35px rgba(201, 169, 97, 0.2), 0 2px 4px rgba(0, 0, 0, 0.5); }
         .section-subtitle { color: var(--platinum); max-width: 660px; margin: 0 auto; font-size: 1rem; font-weight: 300; }
 
-        .portfolio-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-bottom: 34px; }
-        .portfolio-tab { padding: 11px 22px; border-radius: 50px; background: rgba(201, 169, 97, 0.05); border: 1px solid var(--border-subtle); color: var(--gold-light); font-family: 'Inter', sans-serif; font-size: 0.75rem; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; transition: all 0.3s ease; display: inline-flex; align-items: center; gap: 8px; }
-        .portfolio-tab:hover { border-color: var(--border-gold); background: rgba(201, 169, 97, 0.12); color: var(--gold-highlight); }
-        .portfolio-tab.active { background: var(--gradient-gold); color: #0a0a0c; border-color: transparent; box-shadow: 0 8px 25px rgba(201, 169, 97, 0.3); }
-
-        .portfolio-showcase { display: none; grid-template-columns: 360px 1fr; gap: 60px; align-items: start; background: linear-gradient(180deg, var(--bg-charcoal) 0%, var(--bg-obsidian) 100%); border: 1px solid var(--border-subtle); border-radius: 8px; padding: 50px; position: relative; overflow: hidden; transition: all 0.5s cubic-bezier(0.25, 0.8, 0.25, 1); }
-        .portfolio-showcase.active { display: grid; }
+        .portfolio-showcase { display: grid; grid-template-columns: 360px 1fr; gap: 60px; align-items: start; background: linear-gradient(180deg, var(--bg-charcoal) 0%, var(--bg-obsidian) 100%); border: 1px solid var(--border-subtle); border-radius: 8px; padding: 50px; margin-bottom: 44px; position: relative; overflow: hidden; transition: all 0.5s cubic-bezier(0.25, 0.8, 0.25, 1); }
+        .portfolio-showcase:last-child { margin-bottom: 0; }
         .portfolio-showcase::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 2px; background: var(--gradient-gold); }
         .portfolio-showcase::after { content: ''; position: absolute; top: -50%; right: -20%; width: 500px; height: 500px; background: radial-gradient(circle, rgba(201, 169, 97, 0.06) 0%, transparent 70%); pointer-events: none; z-index: 0; }
         .portfolio-showcase > * { position: relative; z-index: 1; }
@@ -262,13 +257,13 @@
         @media (max-width: 968px) {
             .services-grid, .affiliates-steps, .hd-explanation-grid { grid-template-columns: 1fr; }
             .affiliates-top, .hd-layout { grid-template-columns: 1fr; }
-            .portfolio-showcase.active { grid-template-columns: 280px 1fr; gap: 40px; padding: 40px; }
+            .portfolio-showcase { grid-template-columns: 280px 1fr; gap: 40px; padding: 40px; }
         }
         @media (max-width: 768px) {
             .services-section, .affiliates-section, .hotel-demo-section { padding: 70px 20px 80px; }
             .affiliates-card, .hd-card { padding: 34px 22px; }
             .portfolio { padding: 70px 20px 80px; }
-            .portfolio-showcase.active { grid-template-columns: 1fr; gap: 40px; padding: 36px 24px; }
+            .portfolio-showcase { grid-template-columns: 1fr; gap: 40px; padding: 36px 24px; }
             .portfolio-image-column { max-width: 280px; margin: 0 auto; }
             .portfolio-features { grid-template-columns: 1fr; gap: 10px; }
             .features-toggle-btn { padding: 15px 18px; font-size: 0.78rem; }
@@ -590,7 +585,7 @@
         /* ===== Cursor personalizado ===== */
         @media (pointer: fine) {
             body { cursor: none; }
-            a, button, input, textarea, select, .tech-card, .suggestion-chip, .social-btn, .delta-trigger, .nav-toggle, .nav-link, .features-toggle-btn, .features-close-btn, .hero-cta, .delta-cta-btn, .delta-hero-btn, .delta-send, .delta-close, .back-to-top, .nav-delta-btn, .portfolio-tab, .hd-room-btn, .hd-day, .hd-nav-btn { cursor: none; }
+            a, button, input, textarea, select, .tech-card, .suggestion-chip, .social-btn, .delta-trigger, .nav-toggle, .nav-link, .features-toggle-btn, .features-close-btn, .hero-cta, .delta-cta-btn, .delta-hero-btn, .delta-send, .delta-close, .back-to-top, .nav-delta-btn, .hd-room-btn, .hd-day, .hd-nav-btn { cursor: none; }
             input, textarea { cursor: text; }
             .cursor-dot, .cursor-ring { position: fixed; top: 0; left: 0; pointer-events: none; z-index: 10000; border-radius: 50%; will-change: transform; transform: translate(-50%, -50%); }
             .cursor-dot { width: 6px; height: 6px; background: var(--gold-highlight); box-shadow: 0 0 14px var(--gold), 0 0 4px var(--gold-highlight); }
@@ -636,7 +631,7 @@
             <a href="#contacto" class="nav-link" style="--i:8"><span class="nav-num">09</span>Contacto</a>
             <a href="https://calendar.app.google/YLrzjPR8ys6vUxtL7" target="_blank" rel="noopener noreferrer" class="nav-link" style="--i:9"><span class="nav-num">10</span>Agendar tu cita</a>
             <button class="nav-delta-btn" id="navDeltaBtn" type="button" style="--i:10">
-                <img src="https://i.imgur.com/00U5uMm.jpeg" alt="Katalina" class="katalina-bot-img" loading="eager" referrerpolicy="no-referrer">
+                <img src="https://res.cloudinary.com/mnfa001m/image/upload/v1796759437/IMG_20261128_164932.jpg" alt="Katalina" class="katalina-bot-img" loading="eager" referrerpolicy="no-referrer">
                 Chatear con Katalina
             </button>
         </nav>
@@ -647,7 +642,7 @@
     <header class="hero" id="inicio">
         <div class="hero-video-wrapper">
             <video autoplay muted loop playsinline preload="auto">
-                <source src="https://i.imgur.com/DVWlkCj.mp4" type="video/mp4">
+                <source src="https://res.cloudinary.com/mnfa001m/video/upload/v1796753552/video_hero.mp4" type="video/mp4">
             </video>
         </div>
         <div class="hero-gold-line"></div>
@@ -671,7 +666,7 @@
             <div class="hero-delta-invite">
                 <button class="delta-hero-btn" id="deltaHeroBtn" aria-label="Chatear con Katalina">
                     <span class="delta-hero-icon">
-                        <img src="https://i.imgur.com/00U5uMm.jpeg" alt="Katalina" class="katalina-bot-img" loading="eager" referrerpolicy="no-referrer">
+                        <img src="https://res.cloudinary.com/mnfa001m/image/upload/v1796759437/IMG_20261128_164932.jpg" alt="Katalina" class="katalina-bot-img" loading="eager" referrerpolicy="no-referrer">
                         <span class="delta-hero-status"></span>
                     </span>
                     <span class="delta-hero-text">
@@ -691,16 +686,10 @@
             <p class="section-subtitle">Conoce cómo desarrollamos soluciones digitales de alto impacto adaptadas a cada proyecto.</p>
         </div>
 
-        <div class="portfolio-tabs" role="tablist" aria-label="Proyectos del portafolio">
-            <button class="portfolio-tab active" type="button" role="tab" aria-selected="true" data-project="remanso">
-                <i class="fas fa-umbrella-beach"></i> Cabañas El Remanso
-            </button>
-        </div>
-
-        <div class="portfolio-showcase active" id="project-remanso" role="tabpanel">
+        <div class="portfolio-showcase" id="project-remanso">
             <div class="portfolio-image-column">
                 <div class="portfolio-image-wrapper">
-                    <img src="https://i.imgur.com/EG9cjQV.jpeg" 
+                    <img src="https://res.cloudinary.com/mnfa001m/image/upload/v1796761897/1796761837113.jpg" 
                          alt="Cabañas El Remanso - Caso de éxito Haxor's Company" 
                          loading="eager"
                          fetchpriority="high"
@@ -753,6 +742,61 @@
                 </div>
             </div>
         </div>
+
+        <div class="portfolio-showcase" id="project-latino-proud">
+            <div class="portfolio-image-column">
+                <div class="portfolio-image-wrapper">
+                    <img src="https://res.cloudinary.com/mnfa001m/image/upload/v1796762961/1796762117746.jpg" 
+                         alt="Latino Proud Dispatch - Caso de éxito Haxor's Company" 
+                         loading="lazy"
+                         decoding="async"
+                         referrerpolicy="no-referrer"
+                         onload="this.parentElement.classList.add('loaded')">
+                </div>
+                <a href="https://latinosprouddispatch.com" target="_blank" rel="noopener noreferrer" class="hero-cta portfolio-visit-btn">
+                    <span>Visitar Sitio Web</span>
+                    <i class="fas fa-external-link-alt"></i>
+                </a>
+            </div>
+
+            <div class="portfolio-info">
+                <span class="portfolio-project-tag">Caso de Éxito</span>
+                <h3>Latino Proud Dispatch</h3>
+                <p class="portfolio-desc">
+                    Plataforma web desarrollada para <strong>Latino Proud Dispatch</strong>, enfocada en 
+                    conectar conductores y operadores con servicios especializados, cotizaciones rápidas 
+                    y atención continua con inteligencia artificial.
+                </p>
+
+                <button class="features-toggle-btn" id="featuresToggleLatino" aria-expanded="false" aria-controls="featuresContainerLatino">
+                    <span class="features-toggle-left">
+                        <i class="fas fa-star"></i>
+                        Características del Proyecto
+                    </span>
+                    <span class="features-toggle-right">
+                        <span class="features-toggle-text">Ver más</span>
+                        <i class="fas fa-chevron-down features-chevron"></i>
+                    </span>
+                </button>
+
+                <div class="features-container" id="featuresContainerLatino">
+                    <ul class="portfolio-features">
+                        <li><i class="fas fa-check"></i> Video de cabecera de alta calidad</li>
+                        <li><i class="fas fa-check"></i> Botones de redes sociales</li>
+                        <li><i class="fas fa-check"></i> Testimonios de clientes en video</li>
+                        <li><i class="fas fa-check"></i> Chat con IA y atención 24/7 ("Julián")</li>
+                        <li><i class="fas fa-check"></i> Formulario de cotización gratuita</li>
+                        <li><i class="fas fa-check"></i> Agendamiento de citas en línea</li>
+                        <li><i class="fas fa-check"></i> Secciones de servicios, proceso y programas (MC Leasing y Hotshot)</li>
+                        <li><i class="fas fa-check"></i> Número de contacto directo y correo</li>
+                    </ul>
+                    <button class="features-close-btn" id="featuresCloseLatino">
+                        <i class="fas fa-times"></i>
+                        Cerrar características
+                    </button>
+                </div>
+            </div>
+        </div>
     </section>
 
     <section class="media-section" id="videos-publicitarios">
@@ -765,7 +809,7 @@
             <div class="media-visual">
                 <div class="media-player">
                     <video id="adPromoVideo" controls playsinline preload="metadata">
-                        <source src="https://i.imgur.com/O3CQrHH.mp4" type="video/mp4">
+                        <source src="https://res.cloudinary.com/mnfa001m/video/upload/v1796756562/video_piblicitario.mp4" type="video/mp4">
                         Tu navegador no soporta videos HTML5.
                     </video>
                 </div>
@@ -1202,7 +1246,7 @@
     <section class="delta-cta-section" id="contacto">
         <div class="delta-cta-card">
             <div class="delta-cta-icon">
-                <img src="https://i.imgur.com/00U5uMm.jpeg" alt="Katalina" class="katalina-bot-img" loading="lazy" referrerpolicy="no-referrer">
+                <img src="https://res.cloudinary.com/mnfa001m/image/upload/v1796759437/IMG_20261128_164932.jpg" alt="Katalina" class="katalina-bot-img" loading="lazy" referrerpolicy="no-referrer">
             </div>
             <span class="delta-cta-eyebrow">Asistente Inteligente 24/7</span>
             <h2 class="delta-cta-title">¿Tienes preguntas? Habla con <em>Katalina</em></h2>
@@ -1246,7 +1290,7 @@
         <button class="delta-trigger" id="deltaTrigger" aria-label="Abrir chat con Katalina">
             <span class="status-dot"></span>
             <span class="shine"></span>
-            <img src="https://i.imgur.com/00U5uMm.jpeg" alt="Katalina" class="katalina-bot-img" loading="eager" referrerpolicy="no-referrer">
+            <img src="https://res.cloudinary.com/mnfa001m/image/upload/v1796759437/IMG_20261128_164932.jpg" alt="Katalina" class="katalina-bot-img" loading="eager" referrerpolicy="no-referrer">
             <span class="tooltip">Katalina</span>
         </button>
         <a href="https://www.facebook.com/share/1CjxbV14s1/" class="social-btn facebook" aria-label="Facebook" target="_blank" rel="noopener"><span class="status-dot"></span><span class="shine"></span><i class="fab fa-facebook-f"></i><span class="label">Facebook</span></a>
@@ -1258,10 +1302,10 @@
     <div class="delta-window" id="deltaWindow" role="dialog" aria-labelledby="deltaTitle">
         <div class="katalina-stage" id="katalinaStage" aria-hidden="true">
             <video class="katalina-video" id="katalinaIdle" muted loop playsinline preload="metadata">
-                <source src="https://i.imgur.com/9fTBExc.mp4" type="video/mp4">
+                <source src="https://res.cloudinary.com/mnfa001m/video/upload/v1796756395/pensando.mp4" type="video/mp4">
             </video>
             <video class="katalina-video" id="katalinaThinking" muted loop playsinline preload="metadata">
-                <source src="https://i.imgur.com/xlQUwnh.mp4" type="video/mp4">
+                <source src="https://res.cloudinary.com/mnfa001m/video/upload/v1796756348/escribiendo.mp4" type="video/mp4">
             </video>
             <div class="katalina-overlay"></div>
         </div>
@@ -1269,7 +1313,7 @@
         <div class="delta-content">
             <div class="delta-header">
                 <div class="delta-avatar">
-                    <img src="https://i.imgur.com/00U5uMm.jpeg" alt="Katalina" class="katalina-bot-img" loading="eager" referrerpolicy="no-referrer">
+                    <img src="https://res.cloudinary.com/mnfa001m/image/upload/v1796759437/IMG_20261128_164932.jpg" alt="Katalina" class="katalina-bot-img" loading="eager" referrerpolicy="no-referrer">
                 </div>
                 <div class="delta-info">
                     <h4 id="deltaTitle">Katalina</h4>
@@ -1551,29 +1595,13 @@
             gsap.from('.affiliates-card', { scrollTrigger: { trigger: '.affiliates-section', start: 'top 85%' }, opacity: 0, y: 35, duration: 0.9, ease: 'power3.out', clearProps: 'opacity,transform' });
             gsap.from('.hd-card, .hd-info-card', { scrollTrigger: { trigger: '.hotel-demo-section', start: 'top 85%' }, opacity: 0, y: 30, duration: 0.85, stagger: 0.1, ease: 'power3.out', clearProps: 'opacity,transform' });
             gsap.from('#portafolio .portfolio-header > *', { scrollTrigger: { trigger: '#portafolio .portfolio-header', start: 'top 85%' }, opacity: 0, y: 30, duration: 0.9, stagger: 0.15, ease: 'power3.out' });
-            gsap.from('.portfolio-image-column', { scrollTrigger: { trigger: '.portfolio-showcase.active', start: 'top 80%' }, opacity: 0, x: -60, duration: 1.1, ease: 'power3.out', clearProps: 'opacity,transform' });
-            gsap.from(['.portfolio-project-tag', '.portfolio-info h3', '.portfolio-desc'], { scrollTrigger: { trigger: '.portfolio-showcase.active', start: 'top 80%' }, opacity: 0, x: 60, duration: 1, stagger: 0.08, ease: 'power3.out', clearProps: 'opacity,transform' });
-            gsap.from('.features-toggle-btn', { scrollTrigger: { trigger: '.portfolio-showcase.active', start: 'top 80%' }, x: 60, duration: 1, delay: 0.32, ease: 'power3.out', clearProps: 'transform' });
+            gsap.utils.toArray('.portfolio-showcase').forEach(showcase => {
+                gsap.from(showcase.querySelector('.portfolio-image-column'), { scrollTrigger: { trigger: showcase, start: 'top 80%' }, opacity: 0, x: -60, duration: 1.1, ease: 'power3.out', clearProps: 'opacity,transform' });
+                gsap.from(showcase.querySelectorAll('.portfolio-project-tag, .portfolio-info h3, .portfolio-desc'), { scrollTrigger: { trigger: showcase, start: 'top 80%' }, opacity: 0, x: 60, duration: 1, stagger: 0.08, ease: 'power3.out', clearProps: 'opacity,transform' });
+                gsap.from(showcase.querySelector('.features-toggle-btn'), { scrollTrigger: { trigger: showcase, start: 'top 80%' }, x: 60, duration: 1, delay: 0.32, ease: 'power3.out', clearProps: 'transform' });
+            });
             gsap.from('.delta-cta-card', { scrollTrigger: { trigger: '.delta-cta-section', start: 'top 85%' }, opacity: 0, y: 50, duration: 1, ease: 'power3.out', clearProps: 'opacity,transform' });
             gsap.from('.social-sidebar > *', { opacity: 0, x: 60, duration: 0.8, stagger: 0.1, delay: 1.4, ease: 'power3.out' });
-        });
-
-        /* ===== Pestañas de Portafolio ===== */
-        document.querySelectorAll('.portfolio-tab').forEach(tab => {
-            tab.addEventListener('click', () => {
-                const targetId = 'project-' + tab.dataset.project;
-                document.querySelectorAll('.portfolio-tab').forEach(t => {
-                    t.classList.remove('active');
-                    t.setAttribute('aria-selected', 'false');
-                });
-                document.querySelectorAll('.portfolio-showcase').forEach(panel => {
-                    panel.classList.remove('active');
-                });
-                tab.classList.add('active');
-                tab.setAttribute('aria-selected', 'true');
-                const activePanel = document.getElementById(targetId);
-                if (activePanel) activePanel.classList.add('active');
-            });
         });
 
         document.querySelectorAll('.social-btn, .delta-trigger').forEach(btn => {
@@ -1588,16 +1616,38 @@
             });
         });
 
-        const featuresToggle = document.getElementById('featuresToggle');
-        const featuresContainer = document.getElementById('featuresContainer');
-        const featuresClose = document.getElementById('featuresClose');
-        const featuresText = featuresToggle.querySelector('.features-toggle-text');
+        function setupFeatureAccordion(toggleId, containerId, closeId) {
+            const toggleBtn = document.getElementById(toggleId);
+            const container = document.getElementById(containerId);
+            const closeBtn = document.getElementById(closeId);
+            if (!toggleBtn || !container || !closeBtn) return;
+            const textEl = toggleBtn.querySelector('.features-toggle-text');
 
-        function openFeatures() { featuresContainer.classList.add('open'); featuresToggle.classList.add('active'); featuresToggle.setAttribute('aria-expanded', 'true'); if (featuresText) featuresText.textContent = 'Cerrar'; }
-        function closeFeatures() { featuresContainer.classList.remove('open'); featuresToggle.classList.remove('active'); featuresToggle.setAttribute('aria-expanded', 'false'); if (featuresText) featuresText.textContent = 'Ver más'; }
+            function openBox() {
+                container.classList.add('open');
+                toggleBtn.classList.add('active');
+                toggleBtn.setAttribute('aria-expanded', 'true');
+                if (textEl) textEl.textContent = 'Cerrar';
+            }
+            function closeBox() {
+                container.classList.remove('open');
+                toggleBtn.classList.remove('active');
+                toggleBtn.setAttribute('aria-expanded', 'false');
+                if (textEl) textEl.textContent = 'Ver más';
+            }
 
-        featuresToggle.addEventListener('click', () => { if (featuresContainer.classList.contains('open')) closeFeatures(); else openFeatures(); });
-        featuresClose.addEventListener('click', () => { closeFeatures(); setTimeout(() => { featuresToggle.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, 100); });
+            toggleBtn.addEventListener('click', () => {
+                if (container.classList.contains('open')) closeBox();
+                else openBox();
+            });
+            closeBtn.addEventListener('click', () => {
+                closeBox();
+                setTimeout(() => { toggleBtn.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, 100);
+            });
+        }
+
+        setupFeatureAccordion('featuresToggle', 'featuresContainer', 'featuresClose');
+        setupFeatureAccordion('featuresToggleLatino', 'featuresContainerLatino', 'featuresCloseLatino');
 
         const deltaTrigger = document.getElementById('deltaTrigger');
         const deltaWindow = document.getElementById('deltaWindow');
@@ -1670,7 +1720,7 @@
         function pick(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
 
         const KB = {
-            saludo: ["¡Hola! Qué gusto saludarte. Soy <strong>Katalina</strong>, segunda al mando en <strong>haxor's company</strong>. ¿En qué te ayudo hoy?","¡Bienvenido a <strong>haxor's company</strong>! Soy <strong>Katalina</strong>. Estoy lista para contarte sobre nuestros servicios, precios, afiliados (30%), disponibilidad para hoteles, citas, requisitos, pagos o portafolio. ¿Qué necesitas saber?","¡Hola! Por aquí <strong>Katalina</strong>. Trabajamos para cualquier tipo de negocio o industria con páginas web, videos publicitarios con IA y creación de logos. ¿Por dónde empezamos?","¡Saludos! Soy <strong>Katalina</strong>, segunda al mando en la empresa. Dime qué servicio te interesa o qué duda tienes sobre la página web."],
+            saludo: ["¡Hola! Qué gusto saludarte. Soy <strong>Katalina</strong>, segunda al mando en la operación de <strong>haxor's company</strong>. ¿En qué te ayudo hoy?","¡Bienvenido a <strong>haxor's company</strong>! Soy <strong>Katalina</strong>. Estoy lista para contarte sobre nuestros servicios, precios, afiliados (30%), disponibilidad para hoteles, citas, requisitos, pagos o portafolio. ¿Qué necesitas saber?","¡Hola! Por aquí <strong>Katalina</strong>. Trabajamos para cualquier tipo de negocio o industria con páginas web, videos publicitarios con IA y creación de logos. ¿Por dónde empezamos?","¡Saludos! Soy <strong>Katalina</strong>, segunda al mando en la empresa. Dime qué servicio te interesa o qué duda tienes sobre la página web."],
             citas: "Puedes revisar los días y horarios disponibles y reservar tu sesión de 30 minutos directamente en nuestro calendario oficial:<br><br>📅 <a href='https://calendar.app.google/YLrzjPR8ys6vUxtL7' target='_blank' rel='noopener noreferrer'>Agendar tu cita en Google Calendar</a><br><br>También puedes escribirnos por WhatsApp al 📞 <strong>+57 304 2911117</strong>.",
             hoteles_vivo: "Para <strong>hoteles y cabañas</strong> implementamos sistemas de <strong>disponibilidad en tiempo real</strong>: los huéspedes ven qué días están ocupados y cuáles están libres antes de llamar o escribir, evitando mensajes innecesarios cuando el alojamiento está lleno.<br><br>Puedes probarlo en la sección <strong>Hoteles en Vivo</strong> de esta página o agendar una asesoría al 📞 <strong>+57 304 2911117</strong>.",
             servicios: "En <strong>haxor's company</strong> trabajamos para <strong>cualquier tipo de negocio o industria</strong>. Nuestros servicios activos son:<br><br>• <strong>Páginas web de alto nivel</strong> — desde $600.000 COP<br>• <strong>Videos publicitarios con IA</strong> — desde $50.000 COP<br>• <strong>Creación de logos</strong> — $40.000 COP<br>• <strong>Videos musicales con IA</strong> — cotización según duración y complejidad<br><br>Además contamos con nuestro <strong>Programa de Afiliados con el 30% de comisión</strong> por cada nuevo cliente referido. <em>Nota:</em> el desarrollo de aplicaciones móviles está pausado temporalmente y la integración de agentes de IA está en proceso.<br><br>¿Sobre cuál te gustaría más detalle?",
@@ -1707,7 +1757,7 @@
             tecnologia: "En la sección <strong>Tecnologías</strong> verás las herramientas con las que trabajamos: <strong>Kling AI, Google Gemini, Google Flow, Gemini Notebook, Claude, DeepSeek, GitHub, GitHub Copilot, Hostinger, Netlify, GitHub Pages, Imgur, Termux, F-Droid, Nmap, Notion, Flutter, Dart, Visual Studio Code y Facturero Premium</strong>.<br><br>¿Quieres saber cómo aplican a tu proyecto?",
             sugerencias: "Según lo que busques, te sugiero:<br><br>🎨 <strong>Arranque rápido de marca:</strong> logo (<strong>$40.000 COP</strong>) o video publicitario con IA (<strong>desde $50.000 COP</strong>).<br>💻 <strong>Presencia digital completa:</strong> página web (<strong>desde $600.000 COP</strong>).<br>🤝 <strong>Ingresos por referidos:</strong> gana el <strong>30%</strong> trayendo nuevos clientes.<br><br>¿Cuál te llama más la atención?",
             incluye_web: "La <strong>página web desde $600.000 COP</strong> incluye:<br><br>✓ Chatbot inteligente<br>✓ Imágenes y videos<br>✓ Sección de reseñas<br>✓ Botones de redes sociales<br>✓ Menús alternativos y contacto<br>✓ Diseño responsive y animaciones<br><br>Dominio y hosting van por aparte.<br><br><strong>¿Quieres empezar ya?</strong>",
-            portafolio: "En la sección <strong>Portafolio</strong> puedes conocer nuestro caso destacado:<br><br>🏔️ <strong>Cabañas El Remanso</strong> — Sitio web completo para alojamiento turístico (<a href='https://Cabañaselremanso.com' target='_blank' rel='noopener'>https://Cabañaselremanso.com</a>).<br><br>¿Te gustaría un proyecto similar para tu negocio?",
+            portafolio: "En la sección <strong>Portafolio</strong> puedes conocer nuestros casos destacados:<br><br>🏔️ <strong>Cabañas El Remanso</strong> — Sitio web completo para alojamiento turístico (<a href='https://Cabañaselremanso.com' target='_blank' rel='noopener'>https://Cabañaselremanso.com</a>).<br>🚛 <strong>Latino Proud Dispatch</strong> — Plataforma web con chat IA 24/7, cotización, citas y programas MC Leasing y Hotshot (<a href='https://latinosprouddispatch.com' target='_blank' rel='noopener noreferrer'>https://latinosprouddispatch.com</a>).<br><br>¿Te gustaría un proyecto similar para tu negocio?",
             ubicacion: "Atendemos de forma digital para clientes en Colombia y distintos lugares, adaptándonos a cualquier tipo de negocio o sector.<br><br>📞 <strong>+57 304 2911117</strong> · ✉️ <strong>hefesto4408@gmail.com</strong>. ¿Algo más?",
             seo: "Nuestras páginas web cuidan estructura, carga rápida, metadatos básicos y compatibilidad móvil. Si buscas optimización avanzada adicional, podemos revisarlo.<br><br>¿Te interesa cotizar una web?",
             responsive: "¡Sí! Todas las páginas web se diseñan para verse y funcionar de forma adaptable tanto en celular como en tablet y computador.<br><br>¿Quieres saber qué incluye la web?",
@@ -1790,7 +1840,7 @@
             if (/(afiliad|referid|comisi[oó]n|ganar dinero|30\s*%|traer clientes|traer un cliente)/.test(msg)) return KB.afiliados;
             if (/(agente de ia|agentes de ia|integraci[oó]n de agentes)/.test(msg)) return KB.agentes_ia;
 
-            if (/(portafolio|portfolio|casos de [eé]xito|caso de [eé]xito|ejemplos|trabajos anteriores|trabajos realizados|trabajos hechos|trabajos terminados|muestras?|proyectos|proyectos terminados|proyectos realizados|proyectos hechos|[uú]ltimos proyectos|p[aá]ginas creadas|p[aá]ginas hechas|p[aá]ginas realizadas|sitios creados|sitios web creados|sitios hechos|sitios realizados|p[aá]ginas que han creado|p[aá]ginas que han hecho|qu[eé] han hecho|qu[eé] han creado|qu[eé] han desarrollado|qu[eé] han dise[nñ]ado|qu[eé] proyectos tienen|qu[eé] p[aá]ginas tienen|qu[eé] sitios tienen|qu[eé] trabajos tienen|clientes anteriores|clientes que han tenido|link de (sus|tus) (p[aá]ginas|proyectos|trabajos)|enlace de (sus|tus) (p[aá]ginas|proyectos|trabajos)|mu[eé]strame (sus|tus) (p[aá]ginas|proyectos|trabajos)|mu[eé]strame ejemplos|mu[eé]strame proyectos|ver proyectos|ver portafolio|ver trabajos|caba[nñ]as el remanso|el remanso|caba[nñ]as)/.test(msg)) return KB.portafolio;
+            if (/(portafolio|portfolio|casos de [eé]xito|caso de [eé]xito|ejemplos|trabajos anteriores|trabajos realizados|trabajos hechos|trabajos terminados|muestras?|proyectos|proyectos terminados|proyectos realizados|proyectos hechos|[uú]ltimos proyectos|p[aá]ginas creadas|p[aá]ginas hechas|p[aá]ginas realizadas|sitios creados|sitios web creados|sitios hechos|sitios realizados|p[aá]ginas que han creado|p[aá]ginas que han hecho|qu[eé] han hecho|qu[eé] han creado|qu[eé] han desarrollado|qu[eé] han dise[nñ]ado|qu[eé] proyectos tienen|qu[eé] p[aá]ginas tienen|qu[eé] sitios tienen|qu[eé] trabajos tienen|clientes anteriores|clientes que han tenido|link de (sus|tus) (p[aá]ginas|proyectos|trabajos)|enlace de (sus|tus) (p[aá]ginas|proyectos|trabajos)|mu[eé]strame (sus|tus) (p[aá]ginas|proyectos|trabajos)|mu[eé]strame ejemplos|mu[eé]strame proyectos|ver proyectos|ver portafolio|ver trabajos|caba[nñ]as el remanso|el remanso|caba[nñ]as|latino proud|dispatch)/.test(msg)) return KB.portafolio;
 
             if (/(qui[eé]n (te |lo |la )?(cre[oó]|hizo|program[oó]|dise[nñ][oó])|creador|fundador|due[nñ]o|ceo|giovanny|scarpetta|qui[eé]n est[aá] detr[a]s)/.test(msg)) { if (/(giovanny|scarpetta)/.test(msg)) return KB.ceo; return KB.creador; }
 
@@ -2155,7 +2205,7 @@
             }
             animateRing();
 
-            const hoverTargets = 'a, button, .tech-card, .suggestion-chip, .social-btn, .delta-trigger, .nav-toggle, .nav-link, .features-toggle-btn, .features-close-btn, .hero-cta, .delta-cta-btn, .delta-hero-btn, .delta-send, .delta-close, .back-to-top, .nav-delta-btn, .media-player, .delta-input-area input, .portfolio-tab, .hd-room-btn, .hd-day, .hd-nav-btn';
+            const hoverTargets = 'a, button, .tech-card, .suggestion-chip, .social-btn, .delta-trigger, .nav-toggle, .nav-link, .features-toggle-btn, .features-close-btn, .hero-cta, .delta-cta-btn, .delta-hero-btn, .delta-send, .delta-close, .back-to-top, .nav-delta-btn, .media-player, .delta-input-area input, .hd-room-btn, .hd-day, .hd-nav-btn';
             document.querySelectorAll(hoverTargets).forEach(el => {
                 el.addEventListener('mouseenter', () => cursorRing.classList.add('hover'));
                 el.addEventListener('mouseleave', () => cursorRing.classList.remove('hover'));
