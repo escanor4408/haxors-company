@@ -146,6 +146,49 @@
         .affiliate-step h4 { font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; color: var(--pearl); font-weight: 600; margin-bottom: 8px; }
         .affiliate-step p { font-size: 0.88rem; color: var(--platinum); font-weight: 300; line-height: 1.6; }
 
+        /* ===== Juegos Creados por Haxor's Company ===== */
+        .games-section { padding: 90px 24px 100px; max-width: 1240px; margin: 0 auto; position: relative; }
+        .games-card { background: linear-gradient(145deg, rgba(22, 22, 27, 0.96) 0%, rgba(10, 10, 12, 0.98) 100%); border: 1px solid var(--border-gold); border-radius: 12px; padding: 48px 44px; position: relative; overflow: hidden; box-shadow: 0 25px 70px rgba(0, 0, 0, 0.55), 0 0 50px rgba(201, 169, 97, 0.1); display: grid; grid-template-columns: auto 1fr; gap: 46px; align-items: center; }
+        .games-card::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 2px; background: var(--gradient-gold); }
+        .games-card::after { content: ''; position: absolute; top: -40%; right: -15%; width: 460px; height: 460px; background: radial-gradient(circle, rgba(201, 169, 97, 0.08) 0%, transparent 70%); pointer-events: none; z-index: 0; }
+        .games-card > * { position: relative; z-index: 1; }
+
+        .game-icon-showcase { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+        .game-app-icon-link { position: relative; display: block; width: 210px; height: 210px; border-radius: 42px; padding: 5px; background: var(--gradient-gold); box-shadow: 0 22px 55px rgba(0, 0, 0, 0.75), 0 0 40px rgba(201, 169, 97, 0.35), inset 0 1px 1px rgba(255, 255, 255, 0.5); transition: transform 0.45s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.45s ease; text-decoration: none; isolation: isolate; }
+        .game-app-icon-link::before { content: ''; position: absolute; inset: -8px; border-radius: 48px; background: radial-gradient(circle, rgba(255, 217, 112, 0.35) 0%, transparent 70%); opacity: 0.6; z-index: -1; transition: opacity 0.4s ease, transform 0.4s ease; }
+        .game-app-icon-link:hover { transform: translateY(-8px) scale(1.03); box-shadow: 0 32px 70px rgba(0, 0, 0, 0.85), 0 0 60px rgba(255, 217, 112, 0.55), inset 0 1px 1px rgba(255, 255, 255, 0.7); }
+        .game-app-icon-link:hover::before { opacity: 1; transform: scale(1.06); }
+        .game-app-icon-inner { position: relative; width: 100%; height: 100%; border-radius: 37px; overflow: hidden; background: #0a0a0c; }
+        .game-app-icon-inner::after { content: ''; position: absolute; top: 0; left: -120%; width: 65%; height: 100%; background: linear-gradient(120deg, transparent 0%, rgba(255, 255, 255, 0.35) 50%, transparent 100%); transform: skewX(-25deg); transition: left 0.8s ease; pointer-events: none; z-index: 2; }
+        .game-app-icon-link:hover .game-app-icon-inner::after { left: 150%; }
+        .game-app-icon-inner img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.5s ease; }
+        .game-app-icon-link:hover .game-app-icon-inner img { transform: scale(1.05); }
+
+        .game-coin-floating { position: absolute; bottom: -14px; right: -14px; width: 72px; height: 72px; border-radius: 50%; background: radial-gradient(circle at 30% 30%, #1f1c14, #0a0a0c); border: 2px solid var(--gold-highlight); padding: 4px; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.8), 0 0 24px rgba(255, 217, 112, 0.55); display: flex; align-items: center; justify-content: center; animation: coinFloat 3.2s ease-in-out infinite; z-index: 3; }
+        .game-coin-floating img { width: 100%; height: 100%; object-fit: contain; border-radius: 50%; display: block; }
+        @keyframes coinFloat { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-6px) rotate(4deg); } }
+
+        .game-icon-hint { font-size: 0.72rem; letter-spacing: 2.2px; text-transform: uppercase; color: var(--gold-light); font-weight: 600; display: inline-flex; align-items: center; gap: 7px; opacity: 0.9; }
+        .game-icon-hint i { color: var(--gold-highlight); font-size: 0.75rem; }
+
+        .haxor-coin-pill { display: inline-flex; align-items: center; gap: 14px; padding: 10px 20px 10px 12px; background: linear-gradient(135deg, rgba(201, 169, 97, 0.14), rgba(18, 18, 22, 0.9)); border: 1px solid var(--border-gold); border-radius: 50px; margin-bottom: 24px; box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35), 0 0 20px rgba(201, 169, 97, 0.12); }
+        .haxor-coin-pill img { width: 42px; height: 42px; object-fit: contain; border-radius: 50%; flex-shrink: 0; filter: drop-shadow(0 0 10px rgba(255, 217, 112, 0.45)); }
+        .haxor-coin-pill-text { display: flex; flex-direction: column; text-align: left; }
+        .haxor-coin-pill-title { font-size: 0.85rem; font-weight: 700; color: var(--gold-highlight); letter-spacing: 0.5px; text-transform: uppercase; }
+        .haxor-coin-pill-sub { font-size: 0.78rem; color: var(--platinum); font-weight: 300; }
+
+        @media (max-width: 968px) {
+            .games-card { grid-template-columns: 1fr; text-align: center; gap: 34px; padding: 38px 28px; }
+            .games-card .portfolio-info { display: flex; flex-direction: column; align-items: center; }
+            .games-card .hero-cta-group { justify-content: center; }
+        }
+        @media (max-width: 768px) {
+            .games-section { padding: 70px 20px 80px; }
+            .game-app-icon-link { width: 185px; height: 185px; border-radius: 36px; }
+            .game-app-icon-inner { border-radius: 31px; }
+            .game-coin-floating { width: 64px; height: 64px; bottom: -10px; right: -10px; }
+        }
+
         /* ===== Demo Disponibilidad Hotelera en Tiempo Real ===== */
         .hotel-demo-section { padding: 90px 24px 110px; max-width: 1240px; margin: 0 auto; position: relative; }
         .hd-card { background: linear-gradient(145deg, rgba(22, 22, 27, 0.96) 0%, rgba(10, 10, 12, 0.98) 100%); border: 1px solid var(--border-gold); border-radius: 12px; padding: 38px; position: relative; overflow: hidden; box-shadow: 0 25px 70px rgba(0, 0, 0, 0.55), 0 0 45px rgba(201, 169, 97, 0.08); margin-bottom: 32px; }
@@ -589,7 +632,7 @@
         /* ===== Cursor personalizado ===== */
         @media (pointer: fine) {
             body { cursor: none; }
-            a, button, input, textarea, select, .tech-card, .suggestion-chip, .social-btn, .delta-trigger, .nav-toggle, .nav-link, .features-toggle-btn, .features-close-btn, .hero-cta, .delta-cta-btn, .delta-hero-btn, .delta-send, .delta-close, .back-to-top, .nav-delta-btn, .hd-room-btn, .hd-day, .hd-nav-btn { cursor: none; }
+            a, button, input, textarea, select, .tech-card, .suggestion-chip, .social-btn, .delta-trigger, .nav-toggle, .nav-link, .features-toggle-btn, .features-close-btn, .hero-cta, .delta-cta-btn, .delta-hero-btn, .delta-send, .delta-close, .back-to-top, .nav-delta-btn, .hd-room-btn, .hd-day, .hd-nav-btn, .game-app-icon-link { cursor: none; }
             input, textarea { cursor: text; }
             .cursor-dot, .cursor-ring { position: fixed; top: 0; left: 0; pointer-events: none; z-index: 10000; border-radius: 50%; will-change: transform; transform: translate(-50%, -50%); }
             .cursor-dot { width: 6px; height: 6px; background: var(--gold-highlight); box-shadow: 0 0 14px var(--gold), 0 0 4px var(--gold-highlight); }
@@ -626,15 +669,16 @@
             <span class="nav-eyebrow">haxor's company</span>
             <a href="#inicio" class="nav-link" style="--i:0"><span class="nav-num">01</span>Inicio</a>
             <a href="#portafolio" class="nav-link" style="--i:1"><span class="nav-num">02</span>Portafolio</a>
-            <a href="#videos-publicitarios" class="nav-link" style="--i:2"><span class="nav-num">03</span>Videos Publicitarios</a>
-            <a href="#videos-musicales" class="nav-link" style="--i:3"><span class="nav-num">04</span>Videos Musicales</a>
-            <a href="#servicios" class="nav-link" style="--i:4"><span class="nav-num">05</span>Servicios</a>
-            <a href="#afiliados" class="nav-link" style="--i:5"><span class="nav-num">06</span>Afiliados</a>
-            <a href="#demo-disponibilidad" class="nav-link" style="--i:6"><span class="nav-num">07</span>Hoteles en Vivo</a>
-            <a href="#tecnologias" class="nav-link" style="--i:7"><span class="nav-num">08</span>Tecnologías</a>
-            <a href="#contacto" class="nav-link" style="--i:8"><span class="nav-num">09</span>Contacto</a>
-            <a href="https://calendar.app.google/YLrzjPR8ys6vUxtL7" target="_blank" rel="noopener noreferrer" class="nav-link" style="--i:9"><span class="nav-num">10</span>Agendar tu cita</a>
-            <button class="nav-delta-btn" id="navDeltaBtn" type="button" style="--i:10">
+            <a href="#juegos" class="nav-link" style="--i:2"><span class="nav-num">03</span>Juegos</a>
+            <a href="#videos-publicitarios" class="nav-link" style="--i:3"><span class="nav-num">04</span>Videos Publicitarios</a>
+            <a href="#videos-musicales" class="nav-link" style="--i:4"><span class="nav-num">05</span>Videos Musicales</a>
+            <a href="#servicios" class="nav-link" style="--i:5"><span class="nav-num">06</span>Servicios</a>
+            <a href="#afiliados" class="nav-link" style="--i:6"><span class="nav-num">07</span>Afiliados</a>
+            <a href="#demo-disponibilidad" class="nav-link" style="--i:7"><span class="nav-num">08</span>Hoteles en Vivo</a>
+            <a href="#tecnologias" class="nav-link" style="--i:8"><span class="nav-num">09</span>Tecnologías</a>
+            <a href="#contacto" class="nav-link" style="--i:9"><span class="nav-num">10</span>Contacto</a>
+            <a href="https://calendar.app.google/YLrzjPR8ys6vUxtL7" target="_blank" rel="noopener noreferrer" class="nav-link" style="--i:10"><span class="nav-num">11</span>Agendar tu cita</a>
+            <button class="nav-delta-btn" id="navDeltaBtn" type="button" style="--i:11">
                 <img src="https://res.cloudinary.com/mnfa001m/image/upload/v1796759437/IMG_20261128_164932.jpg" alt="Katalina" class="katalina-bot-img" loading="eager" referrerpolicy="no-referrer">
                 Chatear con Katalina
             </button>
@@ -798,6 +842,53 @@
                         <i class="fas fa-times"></i>
                         Cerrar características
                     </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="games-section" id="juegos">
+        <div class="portfolio-header">
+            <span class="section-eyebrow">Entretenimiento & Recompensas</span>
+            <h2 class="section-title">Juegos creados por <em>Haxor's Company</em></h2>
+            <p class="section-subtitle">Diviértete, pon a prueba tus conocimientos y convierte tu habilidad en recompensas tangibles.</p>
+        </div>
+
+        <div class="games-card">
+            <div class="game-icon-showcase">
+                <a href="https://escanor4408.github.io/juega-y-aprende" target="_blank" rel="noopener noreferrer" class="game-app-icon-link" aria-label="Jugar Juega y Aprende y ganar Haxor Coin">
+                    <div class="game-app-icon-inner">
+                        <img src="https://res.cloudinary.com/mnfa001m/image/upload/v1796922791/1796920925243.png" alt="Juega y Aprende - Juego oficial de Haxor's Company" loading="lazy" referrerpolicy="no-referrer">
+                    </div>
+                    <div class="game-coin-floating" title="Gana Haxor Coin">
+                        <img src="https://res.cloudinary.com/mnfa001m/image/upload/v1796917288/1796913015791.png" alt="Haxor Coin" loading="lazy" referrerpolicy="no-referrer">
+                    </div>
+                </a>
+                <span class="game-icon-hint"><i class="fas fa-hand-pointer"></i> Toca el ícono para jugar</span>
+            </div>
+
+            <div class="portfolio-info" style="padding-top: 0;">
+                <span class="portfolio-project-tag">Juega & Gana</span>
+                <h3>Juega y Aprende · Haxor Coin</h3>
+                <p class="portfolio-desc">
+                    Con este juego oficial desarrollado por <strong>Haxor's Company</strong>, juegas, superas retos 
+                    y ganas <strong>Haxor Coin</strong> que puedes canjear por <strong>premios reales</strong>. 
+                    Toca el ícono del juego para entrar ahora mismo y empezar a acumular tus monedas.
+                </p>
+
+                <div class="haxor-coin-pill">
+                    <img src="https://res.cloudinary.com/mnfa001m/image/upload/v1796917288/1796913015791.png" alt="Moneda Haxor Coin" loading="lazy" referrerpolicy="no-referrer">
+                    <div class="haxor-coin-pill-text">
+                        <span class="haxor-coin-pill-title">Haxor Coin</span>
+                        <span class="haxor-coin-pill-sub">Acumula monedas jugando y canjéalas por premios reales</span>
+                    </div>
+                </div>
+
+                <div class="hero-cta-group" style="justify-content: flex-start;">
+                    <a href="https://escanor4408.github.io/juega-y-aprende" target="_blank" rel="noopener noreferrer" class="hero-cta">
+                        <i class="fas fa-gamepad"></i>
+                        <span>Jugar Ahora y Ganar Haxor Coin</span>
+                    </a>
                 </div>
             </div>
         </div>
@@ -1597,6 +1688,7 @@
 
             gsap.from('.service-card', { scrollTrigger: { trigger: '.services-grid', start: 'top 85%' }, opacity: 0, y: 30, duration: 0.8, stagger: 0.12, ease: 'power3.out', clearProps: 'opacity,transform' });
             gsap.from('.affiliates-card', { scrollTrigger: { trigger: '.affiliates-section', start: 'top 85%' }, opacity: 0, y: 35, duration: 0.9, ease: 'power3.out', clearProps: 'opacity,transform' });
+            gsap.from('.games-card', { scrollTrigger: { trigger: '.games-section', start: 'top 85%' }, opacity: 0, y: 35, duration: 0.9, ease: 'power3.out', clearProps: 'opacity,transform' });
             gsap.from('.hd-card, .hd-info-card', { scrollTrigger: { trigger: '.hotel-demo-section', start: 'top 85%' }, opacity: 0, y: 30, duration: 0.85, stagger: 0.1, ease: 'power3.out', clearProps: 'opacity,transform' });
             gsap.from('#portafolio .portfolio-header > *', { scrollTrigger: { trigger: '#portafolio .portfolio-header', start: 'top 85%' }, opacity: 0, y: 30, duration: 0.9, stagger: 0.15, ease: 'power3.out' });
             gsap.utils.toArray('.portfolio-showcase').forEach(showcase => {
@@ -2209,7 +2301,7 @@
             }
             animateRing();
 
-            const hoverTargets = 'a, button, .tech-card, .suggestion-chip, .social-btn, .delta-trigger, .nav-toggle, .nav-link, .features-toggle-btn, .features-close-btn, .hero-cta, .delta-cta-btn, .delta-hero-btn, .delta-send, .delta-close, .back-to-top, .nav-delta-btn, .media-player, .delta-input-area input, .hd-room-btn, .hd-day, .hd-nav-btn';
+            const hoverTargets = 'a, button, .tech-card, .suggestion-chip, .social-btn, .delta-trigger, .nav-toggle, .nav-link, .features-toggle-btn, .features-close-btn, .hero-cta, .delta-cta-btn, .delta-hero-btn, .delta-send, .delta-close, .back-to-top, .nav-delta-btn, .media-player, .delta-input-area input, .hd-room-btn, .hd-day, .hd-nav-btn, .game-app-icon-link';
             document.querySelectorAll(hoverTargets).forEach(el => {
                 el.addEventListener('mouseenter', () => cursorRing.classList.add('hover'));
                 el.addEventListener('mouseleave', () => cursorRing.classList.remove('hover'));
@@ -2250,3 +2342,4 @@
     </script>
 </body>
 </html>
+```[cite: 1]
